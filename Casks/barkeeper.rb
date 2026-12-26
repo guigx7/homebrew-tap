@@ -1,12 +1,13 @@
 cask "barkeeper" do
-  version "0.1.0"
-  sha256 "67361f82504a7bdd777923fb93ad8af69b9d7877d20f6a084a63b8f099e0af57"
+  version "0.2.0"
+  sha256 "34f77d9e2f68177e728171e088726d6a8382d24b0dd6bf9c61f094a72d501bbe"
 
   url "https://github.com/guigx7/Barkeeper/releases/download/v#{version}/Barkeeper.zip"
   name "Barkeeper"
   desc "Hide, group and rearrange menu bar items"
   homepage "https://github.com/guigx7/Barkeeper"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Barkeeper.app"
