@@ -1,6 +1,6 @@
 cask "barkeeper" do
-  version "0.2.0"
-  sha256 "34f77d9e2f68177e728171e088726d6a8382d24b0dd6bf9c61f094a72d501bbe"
+  version "0.3.0"
+  sha256 "8466941df880b033fb08eac660eb9e744b140f2d6dc793a695d3036b7ef7eb54"
 
   url "https://github.com/guigx7/Barkeeper/releases/download/v#{version}/Barkeeper.zip"
   name "Barkeeper"
